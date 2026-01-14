@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu du Serpent</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+<h1 id="Finale" >Saidou</h1>
+
+<div id="Scores">Score: <span id="content-score"></span></div>
+<div>
+    <button id="start_me">Commencer</button>
+</div>
+
+
+<div id="count-down">saidou</div>
+<div class="game-container">
+    <canvas id="snakeCanvas"></canvas>
+
+    <div class="game-info">
+        <!--<h2 class="content-game-info">Score: <span id="score">0</span></h2>-->
+        <h3 class="content-game-info">Appuyez sur les flèches pour jouer</h3>
+    </div>
+
+    <button id="restartButton" class="hidden">Recommencer</button>
+</div>
+<!-- Rideau du haut -->
+<div id="topCurtain" class="curtain top"></div>
+
+<!-- Rideau du bas -->
+<div id="bottomCurtain" class="curtain bottom"></div>
+
+
+<div id="monaudio">
+    <audio src="audio/dofi.mp3" id="sound1" controls></audio>
+
+    <audio src="audio/alain.mp3" id="sound2" controls></audio>
+</div>
+<script src="js.js"></script>
+</body>
+</html>
